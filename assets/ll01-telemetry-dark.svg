@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 186" width="900" height="186" role="img" aria-label="LL-01 Telemetry &amp; Engineering Benchmarks (Dark Mode)">
+  <!-- Outer Obsidian Chassis Strip (Dark) -->
+  <rect x="2" y="2" width="896" height="182" rx="14" fill="#1B1D21" stroke="#31353E" stroke-width="1.5"/>
+
+  <!-- BAY 01: NETOPS PORT STANDARD -->
+  <g>
+    <rect x="18" y="16" width="276" height="154" rx="10" fill="#131519" stroke="#282C34" stroke-width="1"/>
+    <text x="32" y="35" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1" fill="#8E939E">01 · NETOPS STANDARD</text>
+    <circle cx="280" cy="32" r="3.2" fill="#22C55E"/>
+
+    <!-- Recessed Mini CLI -->
+    <rect x="30" y="45" width="252" height="74" rx="6" fill="#0A0B0E" stroke="#252931" stroke-width="1"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">
+      <text x="41" y="64" fill="#8E939E">interface 1/1/12</text>
+      <text x="41" y="82" fill="#F0EFEA"> description UPLINK-CORE-01</text>
+      <text x="41" y="100" fill="#22C55E"> ! LLDP + SSH diff backup OK</text>
+    </g>
+
+    <text x="32" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#F0EFEA">DEME GROUP INTERNSHIP</text>
+    <text x="32" y="155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#8E939E">ArubaOS-CX · PRTG · UVexplorer · Visio</text>
+  </g>
+
+  <!-- BAY 02: ANSIBLE IAC BENCHMARKS -->
+  <g>
+    <rect x="312" y="16" width="276" height="154" rx="10" fill="#131519" stroke="#282C34" stroke-width="1"/>
+    <text x="326" y="35" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1" fill="#8E939E">02 · ANSIBLE BENCHMARK</text>
+    <circle cx="574" cy="32" r="3.2" fill="#FF4F00"/>
+
+    <!-- Gauge 1: Provisioning Time -->
+    <text x="326" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#E6E5E0">PROVISIONING TIME</text>
+    <text x="574" y="60" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FF4F00">-87.4%</text>
+    <rect x="326" y="67" width="248" height="11" rx="3" fill="#242830"/>
+    <rect x="326" y="67" width="217" height="11" rx="3" fill="#FF4F00"/>
+
+    <!-- Gauge 2: Config Error Rate -->
+    <text x="326" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#E6E5E0">CONFIG ERROR REDUCTION</text>
+    <text x="574" y="102" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#22C55E">-94.1%</text>
+    <rect x="326" y="109" width="248" height="11" rx="3" fill="#242830"/>
+    <rect x="326" y="109" width="233" height="11" rx="3" fill="#22C55E"/>
+
+    <text x="326" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#F0EFEA">HOGENT BACHELOR THESIS</text>
+    <text x="326" y="155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#8E939E">Win2022 (WinRM) · Ubuntu · Rocky 9</text>
+  </g>
+
+  <!-- BAY 03: EDGE & SELF-HOSTED LAB -->
+  <g>
+    <rect x="606" y="16" width="276" height="154" rx="10" fill="#131519" stroke="#282C34" stroke-width="1"/>
+    <text x="620" y="35" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1" fill="#8E939E">03 · EDGE &amp; HOMELAB</text>
+    <circle cx="868" cy="32" r="3.2" fill="#EAB308"/>
+
+    <!-- 2x2 Stack Modules -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <rect x="620" y="46" width="120" height="33" rx="5" fill="#1F2228" stroke="#31353E" stroke-width="1"/>
+      <text x="630" y="60" font-size="8" font-weight="700" fill="#FF4F00">01 EDGE</text>
+      <text x="630" y="72" font-size="8.8" font-weight="600" fill="#F0EFEA">Cloudflare ZT</text>
+
+      <rect x="748" y="46" width="120" height="33" rx="5" fill="#1F2228" stroke="#31353E" stroke-width="1"/>
+      <text x="758" y="60" font-size="8" font-weight="700" fill="#22C55E">02 WEB</text>
+      <text x="758" y="72" font-size="8.8" font-weight="600" fill="#F0EFEA">React 19 + TS</text>
+
+      <rect x="620" y="86" width="120" height="33" rx="5" fill="#1F2228" stroke="#31353E" stroke-width="1"/>
+      <text x="630" y="100" font-size="8" font-weight="700" fill="#22C55E">03 SEC</text>
+      <text x="630" y="112" font-size="8.8" font-weight="600" fill="#F0EFEA">OWASP + RBAC</text>
+
+      <rect x="748" y="86" width="120" height="33" rx="5" fill="#1F2228" stroke="#31353E" stroke-width="1"/>
+      <text x="758" y="100" font-size="8" font-weight="700" fill="#EAB308">04 LAB</text>
+      <text x="758" y="112" font-size="8.8" font-weight="600" fill="#F0EFEA">Docker + VPN</text>
+    </g>
+
+    <text x="620" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#F0EFEA">PROD APPS + SYNOLOGY DS225+</text>
+    <text x="620" y="155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#8E939E">Tailscale · Grafana · Uptime Kuma · Turso</text>
+  </g>
+</svg>

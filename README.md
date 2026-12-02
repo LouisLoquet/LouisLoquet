@@ -1,70 +1,83 @@
 <p align="center">
-  <img src="./assets/noc-header.svg" alt="Louis Loquet — Network Engineering, Automation &amp; Systems Console" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ll01-hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/ll01-hero-light.svg" />
+    <img src="./assets/ll01-hero-light.svg" alt="LL-01 System Unit — Louis Loquet, System &amp; Network Engineer" width="100%" />
+  </picture>
 </p>
 
-Applied Computer Science student at **HOGENT** and Network Intern at **DEME Group**. I spend most of my time where **enterprise networking, Linux, and automation** meet — standardizing switch infrastructure, automating systems with Ansible, and shipping full-stack web tools when an organization needs one.
+Final-year **Applied Computer Science** student at **HOGENT** (graduating Jan 2027) and **Network &amp; Comm Intern at DEME Group**. I work at the intersection of **enterprise networking, hybrid Linux/Windows automation, and pragmatic full-stack engineering** — standardizing switch infrastructure, codifying operations with Ansible, and shipping production web tools secured behind Cloudflare Edge.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ll01-telemetry-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/ll01-telemetry-light.svg" />
+    <img src="./assets/ll01-telemetry-light.svg" alt="LL-01 Engineering Telemetry &amp; Benchmarks" width="100%" />
+  </picture>
+</p>
 
 ---
 
-### Selected Work
+### `LL-01` Modules &amp; Selected Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/LouisLoquet/Gewest-Reinaertland-Portal">Gewest-Reinaertland-Portal</a></strong> &nbsp;<code>LIVE</code><br />
-      <sub>Production site &amp; operations portal at <a href="https://reinaertland.be">reinaertland.be</a></sub>
+      <code>01 · NETOPS</code> &nbsp;<strong>Enterprise Network Operations</strong><br />
+      <sub>Network &amp; Comm Internship · <strong>DEME Group</strong> (Sept–Dec 2026)</sub>
       <br /><br />
-      Full-stack platform for 9 regional Chiro groups: RBAC dashboard, dynamic registration forms with SEPA/Payconiq QR payments, treasury ledgers, two-way Google Calendar OAuth2 sync, browser-side WebP compression, and full OWASP security hardening.
+      Designed an Enterprise Switch Governance Framework covering naming standards, LLDP-verified port descriptions, scheduled SSH config diff-backups, and firmware lifecycles. Mapped physical/logical Visio topologies, evaluated <strong>PRTG + UVexplorer</strong> L2/L3 discovery, and contributed to <strong>Peplink SpeedFusion</strong> &amp; <strong>Starlink</strong> remote WAN workflows.
       <br /><br />
-      <code>React 19</code> <code>TypeScript</code> <code>Express</code> <code>Turso/LibSQL</code> <code>Cloudflare</code>
+      <code>ArubaOS-CX</code> <code>HPE IMC</code> <code>Fortinet</code> <code>PRTG</code> <code>UVexplorer</code> <code>Peplink</code> <code>Starlink</code> <code>Visio</code>
     </td>
     <td width="50%" valign="top">
-      <strong>Enterprise Network Governance</strong> &nbsp;<code>DEME GROUP</code><br />
-      <sub>Internship — Enterprise Infrastructure Team</sub>
+      <code>02 · IAC-CORE</code> &nbsp;<strong><a href="https://github.com/LouisLoquet/Bachelorproef_25-26-LL">Hybrid Infrastructure Automation</a></strong><br />
+      <sub>Bachelor's Thesis · <strong>HOGENT Applied Computer Science</strong></sub>
       <br /><br />
-      Hands-on work inside a large enterprise switching &amp; security environment: switch inventory and lifecycle tracking, topology documentation, Aruba Central migration readiness, Fortinet firewall operations, and configuration standardization.
+      Researched and implemented reproducible Infrastructure as Code with <strong>Ansible</strong> managing hybrid <strong>Windows Server 2022</strong> (AD, Kerberos, WinRM), <strong>Ubuntu 22.04 LTS</strong>, and <strong>Rocky Linux 9</strong> (OpenSSH) hosts from a central control node — achieving <strong>87.4% faster provisioning</strong> and <strong>94.1% fewer configuration errors</strong> vs. manual ops.
       <br /><br />
-      <code>Aruba</code> <code>HPE</code> <code>Fortinet</code> <code>Aruba Central</code> <code>HPE IMC</code> <code>Visio</code>
+      <code>Ansible</code> <code>WinRM</code> <code>Active Directory</code> <code>Ubuntu</code> <code>Rocky Linux</code> <code>YAML</code> <code>LaTeX</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Starlink &amp; Peplink Remote WAN</strong> &nbsp;<code>CONNECTIVITY</code><br />
-      <sub>Multi-site remote connectivity &amp; asset analysis</sub>
+      <code>03 · FULLSTACK</code> &nbsp;<strong><a href="https://github.com/LouisLoquet/Gewest-Reinaertland-Portal">Gewest Reinaertland Portal</a></strong> &nbsp;<code>LIVE</code><br />
+      <sub>Production operations platform at <a href="https://reinaertland.be">reinaertland.be</a></sub>
       <br /><br />
-      Inventory and cross-source asset reconciliation for Starlink Residential &amp; Mini deployments paired with Peplink WAN infrastructure — covering InControl 2 analysis, standardization, and remote diagnostics.
+      Full-stack platform serving 9 regional Chiro groups: RBAC leader dashboard, dynamic event registration forms with <strong>SEPA/Payconiq QR</strong> payments, treasury ledgers &amp; Excel subsidy exports, <strong>2-way Google Calendar OAuth2</strong> sync, and full <strong>OWASP</strong> hardening (token revocation, strict CSP, 0 npm vulnerabilities) behind Cloudflare Edge Cache Rules.
       <br /><br />
-      <code>Starlink</code> <code>Peplink</code> <code>InControl 2</code> <code>WAN</code> <code>Troubleshooting</code>
+      <code>React 19</code> <code>TypeScript</code> <code>Express</code> <code>Turso/LibSQL</code> <code>Cloudflare</code> <code>OWASP</code>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/LouisLoquet/Bachelorproef_25-26-LL">Manual SysAdmin → Infrastructure as Code</a></strong> &nbsp;<code>THESIS</code><br />
-      <sub><a href="https://github.com/LouisLoquet/Bachelorproef_25-26-LL">Bachelor's Thesis — HOGENT Applied Computer Science</a></sub>
+      <code>04 · SYSTEMS</code> &nbsp;<strong>VOEL AI Workspace &amp; Self-Hosted Lab</strong><br />
+      <sub>B2B Automation Platform &amp; Personal Infrastructure Lab</sub>
       <br /><br />
-      Research and implementation moving from ad-hoc manual server administration to version-controlled, reproducible configuration management across both Linux and Windows environments using Ansible roles and playbooks.
+      Built a deterministic B2B quoting &amp; email-intake workspace (React 19, Express, SQLite, Teamleader Focus sync, Cloudflare Email Worker with 6-layer anti-malware filtering) alongside a self-hosted <strong>Synology DS225+</strong> Docker stack behind <strong>Tailscale Mesh VPN</strong> running Home Assistant, Paperless-NGX, Uptime Kuma, and Grafana.
       <br /><br />
-      <code>Ansible</code> <code>Linux</code> <code>Windows</code> <code>YAML</code> <code>Git</code>
+      <code>Cloudflare Workers</code> <code>Zero Trust</code> <code>Docker</code> <code>Tailscale</code> <code>Grafana</code> <code>SQLite</code>
     </td>
   </tr>
 </table>
 
 ---
 
-### Technical Stack
+### Hardware &amp; Software Stack
 
-| Domain | Technologies & Tools |
+| Domain | Technologies &amp; Tools |
 | :--- | :--- |
-| **Networking** | Aruba, HPE, Cisco, Fortinet, Peplink, Starlink · Switching, VLANs, Routing, WAN, Troubleshooting |
-| **Network Management** | Aruba Central, HPE IMC, Peplink InControl 2, Microsoft Visio |
-| **Systems & Automation** | Linux, Windows Server, Ansible, Infrastructure as Code, Bash, PowerShell, Git, YAML |
-| **Web, Edge & Security** | TypeScript, React 19, Node.js, Express, Tailwind CSS, Turso / LibSQL, Cloudflare, Render |
+| **Enterprise Networking** | ArubaOS-CX, HPE, Cisco, Fortinet, Peplink, Starlink · Switching, VLANs, Routing, L2/L3 Discovery, WAN |
+| **Network Management &amp; Ops** | Aruba Central, HPE IMC, PRTG, UVexplorer, Peplink InControl 2, Microsoft Visio, ServiceNow |
+| **Systems &amp; Automation** | Linux (Ubuntu, Rocky), Windows Server 2022, Active Directory, Ansible, WinRM/Kerberos, Bash, PowerShell, Git |
+| **Web, Edge &amp; Security** | TypeScript, React 19, Node.js, Express, Tailwind CSS v4, SQLite / Turso, Cloudflare Workers &amp; Zero Trust, Docker, Tailscale |
 
 ---
 
-### Credentials & Links
+### Credentials, Leadership &amp; Links
 
-| Certification / Link | Status / Details |
+| Item | Details |
 | :--- | :--- |
-| **Fortinet NSE 1** — Network Security Associate | [Verified on Credly](https://www.credly.com/badges/64893932-b7eb-44d7-9093-cc49bbaff04d/public_url) |
-| **Fortinet NSE 2 & NSE 3** | In progress |
-| **Education** | Bachelor in Applied Computer Science — HOGENT |
-| **Links** | [LinkedIn](https://www.linkedin.com/in/louis-loquet/) &nbsp;·&nbsp; [Credly](https://www.credly.com/users/louis-loquet/badges/) &nbsp;·&nbsp; [reinaertland.be](https://reinaertland.be) &nbsp;·&nbsp; [Gewest-Reinaertland-Portal](https://github.com/LouisLoquet/Gewest-Reinaertland-Portal) |
+| **Fortinet NSE 1** | Network Security Associate — [Verified on Credly](https://www.credly.com/badges/64893932-b7eb-44d7-9093-cc49bbaff04d/public_url) |
+| **Fortinet NSE 2 – 4** | In progress |
+| **Education** | Bachelor in Applied Computer Science — **HOGENT** *(Available Jan 2027)* |
+| **Leadership** | 4+ yrs youth leader at Chiro Sint-Andreas Stekene &amp; Groepsleider of Gewest Reinaertland |
+| **Links** | [LinkedIn](https://www.linkedin.com/in/louis-loquet/) &nbsp;·&nbsp; [Credly](https://www.credly.com/users/louis-loquet/badges/) &nbsp;·&nbsp; [reinaertland.be](https://reinaertland.be) &nbsp;·&nbsp; [Gewest-Reinaertland-Portal](https://github.com/LouisLoquet/Gewest-Reinaertland-Portal) &nbsp;·&nbsp; [Bachelor's Thesis](https://github.com/LouisLoquet/Bachelorproef_25-26-LL) |
