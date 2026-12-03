@@ -82,4 +82,4 @@ Final-year **Applied Computer Science** student at **HOGENT** (graduating Jan 20
 | **Fortinet NSE 4** | In progress |
 | **Education** | Bachelor in Applied Computer Science — **HOGENT** *(Available Jan 2027)* |
 | **Leadership** | 4+ yrs youth leader at Chiro Sint-Andreas Stekene &amp; Groepsleider of Gewest Reinaertland |
-| **Links** | [LinkedIn](https://www.linkedin.com/in/louis-loquet/) &nbsp;·&nbsp; [Credly](https://www.credly.com/users/louis-loquet/badges/credly) &nbsp;·&nbsp; [reinaertland.be](https://reinaertland.be) &nbsp;·&nbsp; [Gewest-Reinaertland-Portal](https://github.com/LouisLoquet/Gewest-Reinaertland-Portal) &nbsp;·&nbsp; [Bachelor's Thesis](https://github.com/LouisLoquet/Bachelorproef_25-26-LL) |
+| **Links** | [Portfolio](https://louisloquet.be) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/louis-loquet/) &nbsp;·&nbsp; [Credly](https://www.credly.com/users/louis-loquet/badges/credly) &nbsp;·&nbsp; [reinaertland.be](https://reinaertland.be) &nbsp;·&nbsp; [Gewest-Reinaertland-Portal](https://github.com/LouisLoquet/Gewest-Reinaertland-Portal) &nbsp;·&nbsp; [Bachelor's Thesis](https://github.com/LouisLoquet/Bachelorproef_25-26-LL) |
