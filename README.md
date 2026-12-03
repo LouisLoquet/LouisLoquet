@@ -76,8 +76,10 @@ Final-year **Applied Computer Science** student at **HOGENT** (graduating Jan 20
 
 | Item | Details |
 | :--- | :--- |
-| **Fortinet NSE 1** | Network Security Associate — [Verified on Credly](https://www.credly.com/badges/64893932-b7eb-44d7-9093-cc49bbaff04d/public_url) |
-| **Fortinet NSE 2 – 4** | In progress |
+| **Fortinet NSE 1** | Cybersec & Cloud fundamentals - [Verified on Credly](https://www.credly.com/badges/64893932-b7eb-44d7-9093-cc49bbaff04d/public_url) |
+| **Fortinet NSE 2** | Intro to NGFW - [Verified on Credly](https://www.credly.com/badges/3292dd3e-96dd-4a20-afe1-fdbd4ae2fc86/public_url) |
+| **Fortinet NSE 3** | Fortigate Operator - [Verified on Credly](https://www.credly.com/badges/f17e2aa2-209e-4db0-84e0-6be7d8a87e8d/public_url) |
+| **Fortinet NSE 4** | In progress |
 | **Education** | Bachelor in Applied Computer Science — **HOGENT** *(Available Jan 2027)* |
 | **Leadership** | 4+ yrs youth leader at Chiro Sint-Andreas Stekene &amp; Groepsleider of Gewest Reinaertland |
-| **Links** | [LinkedIn](https://www.linkedin.com/in/louis-loquet/) &nbsp;·&nbsp; [Credly](https://www.credly.com/users/louis-loquet/badges/) &nbsp;·&nbsp; [reinaertland.be](https://reinaertland.be) &nbsp;·&nbsp; [Gewest-Reinaertland-Portal](https://github.com/LouisLoquet/Gewest-Reinaertland-Portal) &nbsp;·&nbsp; [Bachelor's Thesis](https://github.com/LouisLoquet/Bachelorproef_25-26-LL) |
+| **Links** | [LinkedIn](https://www.linkedin.com/in/louis-loquet/) &nbsp;·&nbsp; [Credly](https://www.credly.com/users/louis-loquet/badges/credly) &nbsp;·&nbsp; [reinaertland.be](https://reinaertland.be) &nbsp;·&nbsp; [Gewest-Reinaertland-Portal](https://github.com/LouisLoquet/Gewest-Reinaertland-Portal) &nbsp;·&nbsp; [Bachelor's Thesis](https://github.com/LouisLoquet/Bachelorproef_25-26-LL) |
