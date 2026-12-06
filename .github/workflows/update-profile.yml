@@ -1,0 +1,51 @@
+name: Update Profile Card
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-card
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Generate profile SVGs
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate dark and light SVG cards
+        env:
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_profile.py
+
+      - name: Commit and push if SVGs changed
+        run: |
+          if git diff --quiet assets/dark_mode.svg assets/light_mode.svg && [ -z "$(git ls-files --others --exclude-standard assets/dark_mode.svg assets/light_mode.svg)" ]; then
+            echo "No SVG changes detected."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/dark_mode.svg assets/light_mode.svg
+          git commit -m "chore(profile): update GitHub stats SVGs"
+          git push
