@@ -171,7 +171,7 @@
     <text x="248" y="197" class="mono row" xml:space="preserve"><tspan class="key">Web</tspan><tspan class="dots"> ........ </tspan><tspan class="val">louisloquet.be</tspan></text>
     <line x1="248" y1="212.5" x2="812" y2="212.5" stroke="#30363d" stroke-width="1" stroke-dasharray="2 4" />
     <text x="248" y="232" class="mono row" xml:space="preserve"><tspan class="stat-key">Repos</tspan><tspan class="dots"> ...... </tspan><tspan class="val">3</tspan><tspan class="muted"> public</tspan></text>
-    <text x="248" y="252" class="mono row" xml:space="preserve"><tspan class="stat-key">Commits</tspan><tspan class="dots"> .... </tspan><tspan class="val">384</tspan><tspan class="muted"> (past year)</tspan></text>
+    <text x="248" y="252" class="mono row" xml:space="preserve"><tspan class="stat-key">Commits</tspan><tspan class="dots"> .... </tspan><tspan class="val">395</tspan><tspan class="muted"> (past year)</tspan></text>
     <text x="248" y="272" class="mono row" xml:space="preserve"><tspan class="stat-key">Stars</tspan><tspan class="dots"> ...... </tspan><tspan class="val">0</tspan></text>
     <text x="248" y="292" class="mono row" xml:space="preserve"><tspan class="stat-key">Uptime</tspan><tspan class="dots"> ..... </tspan><tspan class="val">4 years, 2 months</tspan></text>
   </g>
